@@ -1,0 +1,75 @@
+.car {
+  width: 450px;
+  background-color: #f7f8fb;
+  padding: 40px;
+}
+
+.car > h3 {
+  font-size: 30px;
+  text-align: center;
+}
+
+.car > .photo {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.car > .info {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+  border-bottom: 1px solid lightgray;
+  padding-bottom: 10px;
+}
+
+.car > .info > .option {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.car > .info > .option > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.car > .info > .option .title {
+  font-weight: 700;
+}
+
+.car > .info > .option .value {
+  font-weight: 700;
+  color: #7f7f7f;
+}
+
+.interactive {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 30px;
+  gap: 30px;
+}
+
+.interactive > .make {
+  width: 200px;
+  font-weight: 700;
+  color: white;
+  background-color: #002c5f;
+  padding: 14px 40px 14px 40px;
+  cursor: pointer;
+}
+
+.interactive > .navi {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+.interactive > .navi > .circle {
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  background-color: #007fa8;
+}

@@ -1,0 +1,46 @@
+.first {
+  height: 839px;
+
+  background-color: black;
+}
+
+.first > .letter {
+  width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 7px;
+}
+.first > .letter > h1 {
+  color: white;
+  font-size: 120px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.first > .letter > span {
+  color: #888888;
+}
+
+.first > .letter > .message {
+  margin-bottom: 60px;
+}
+
+.first > .letter > .viewbutton > button {
+  width: 400px;
+  height: 30px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+  background-color: transparent;
+  border: 1px solid white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.first > .letter > .viewbutton > button:hover {
+  color: #555555;
+  background-color: white;
+}

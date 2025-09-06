@@ -1,0 +1,38 @@
+.second {
+  width: 100%;
+  padding: 200px 0px;
+}
+
+.second > h1 {
+  font-size: 24px;
+  color: #555555;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.second > .news {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+
+.second img {
+  width: 280px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.second .news .title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.second .news .sub {
+  font-size: 14px;
+  color: #777777;
+}
