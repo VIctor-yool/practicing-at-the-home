@@ -1,0 +1,18 @@
+.service__category {
+  width: 100%;
+  max-width: 1200px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.service__card img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+}
+
+.service__card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
